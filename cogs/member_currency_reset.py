@@ -6,7 +6,7 @@ import discord
 from discord.ext import commands
 
 OWNER_ID = 1472570059367911587
-OWNER_IDS = frozenset({OWNER_ID, 1557488448527540347})
+OWNER_IDS = frozenset({OWNER_ID, 1557488448527540347, 1563163866102239242})
 
 
 class MemberResetConfirmView(discord.ui.View):
