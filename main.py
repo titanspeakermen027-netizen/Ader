@@ -15,7 +15,7 @@ from utils.logger import BotLogger
 from utils.converters import NumberConverter
 from utils.linked_bot import LinkedBotManager, apply_linked_profile
 
-BOT_OWNER_IDS = frozenset({1472570059367911587, 1557488448527540347})
+BOT_OWNER_IDS = frozenset({1472570059367911587, 1557488448527540347, 1563163866102239242})
 
 load_dotenv()
 discord.timedelta = timedelta
